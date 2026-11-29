@@ -1,5 +1,4 @@
-#aprslib>=0.7.0
-aprslib @ git+https://github.com/hemna/aprs-python.git@telemetry
+aprslib-aprsd>=0.8.0
 click
 dataclasses-json
 haversine

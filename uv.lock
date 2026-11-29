@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -19,7 +19,7 @@ wheels = [
 name = "aprsd"
 source = { editable = "." }
 dependencies = [
-    { name = "aprslib" },
+    { name = "aprslib-aprsd" },
     { name = "attrs" },
     { name = "ax253" },
     { name = "bitarray" },
@@ -103,7 +103,7 @@ type = [
 [package.metadata]
 requires-dist = [
     { name = "alabaster", marker = "extra == 'docs'", specifier = "==1.0.0" },
-    { name = "aprslib", git = "https://github.com/hemna/aprs-python.git?rev=09cd7a2829a2e9d28ee1566881c843cc4769e590" },
+    { name = "aprslib-aprsd", specifier = "==0.8.0" },
     { name = "attrs", specifier = "==26.1.0" },
     { name = "ax253", specifier = "==0.1.5.post1" },
     { name = "bitarray", specifier = "==3.8.1" },
@@ -175,9 +175,13 @@ requires-dist = [
 provides-extras = ["dev", "docs", "tests", "type"]
 
 [[package]]
-name = "aprslib"
-version = "0.7.2"
-source = { git = "https://github.com/hemna/aprs-python.git?rev=09cd7a2829a2e9d28ee1566881c843cc4769e590#09cd7a2829a2e9d28ee1566881c843cc4769e590" }
+name = "aprslib-aprsd"
+version = "0.8.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/d9/305e8f350fd537e07a2c6d9e69200a3d887719e9ea4059d33097d9257778/aprslib_aprsd-0.8.0.tar.gz", hash = "sha256:309e4af5438883ef6cfca8be2056a0e93800ea2656fac8104047efecd31153b5", size = 51642, upload-time = "2026-11-29T02:52:40.104Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/98/f0/85f4d4918ebdeb99d6aa6847fa45119a9315e72206c81106c4505f9b38fb/aprslib_aprsd-0.8.0-py3-none-any.whl", hash = "sha256:705e327eddae2f324ea13a25851df28cda950149afb277b0de45ee0326d2bc05", size = 38623, upload-time = "2026-11-29T02:52:39.095Z" },
+]
 
 [[package]]
 name = "ast-serialize"
