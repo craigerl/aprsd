@@ -41,6 +41,7 @@ jobs:
           images: hemna6969/aprsd
           tags: |
             type=raw,value=${{ steps.version.outputs.version }},enable=${{ github.ref_type == 'tag' }}
+            type=raw,value=latest,enable=${{ github.ref_type == 'tag' }}
 
       - name: Build and push
         uses: docker/build-push-action@v6

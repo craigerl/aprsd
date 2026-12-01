@@ -47,4 +47,3 @@ jobs:
         push: true
         tags: |
           hemna6969/aprsd:${{ inputs.aprsd_version }}
-          hemna6969/aprsd:latest
