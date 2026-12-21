@@ -22,7 +22,7 @@ class USWeatherPlugin(plugin.APRSDRegexCommandPluginBase, plugin.APRSFIKEYMixin)
     "weather" - returns weather near the calling callsign
     """
 
-    command_regex = r'^(weather|wx|w)\b'
+    command_regex = r'^[wW]'
 
     command_name = 'USWeather'
     short_description = 'Provide USA only weather of GPS Beacon location'
